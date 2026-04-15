@@ -1,0 +1,2 @@
+# final
+ai-trading-terminal
